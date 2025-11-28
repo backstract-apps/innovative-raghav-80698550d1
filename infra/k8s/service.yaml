@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: innovative-raghav-80698550d1-srv
+spec:
+  selector:
+    app: innovative-raghav-80698550d1
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
